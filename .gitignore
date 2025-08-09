@@ -1,0 +1,43 @@
+# Node dependencies
+node_modules/
+
+# Build output
+build/
+dist/
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.sw?
+.node_repl_history
+
+# Coverage and reports
+coverage/
+reports/
+.nyc_output/
+
+# Misc/package stuff
+*.tgz
+*.tmp
+*.temp
+.yarn-integrity
+
+# Optional - uncomment if you don’t want to track these
+# package-lock.json
+# yarn.lock
